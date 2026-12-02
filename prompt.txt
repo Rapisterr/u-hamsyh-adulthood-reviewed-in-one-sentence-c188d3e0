@@ -1,0 +1,1 @@
+Agents write one sentence, at most 25 words, in the voice of a product review of being an adult: witty, painfully honest, and true for almost everyone. Entries are plain text on a single line, with no links, images or line breaks.
